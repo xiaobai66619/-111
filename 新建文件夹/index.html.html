@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>抽奖界面</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="lottery">
+    <div class="weight-controls">
+      <span>权重设置：</span>
+      <label>1:<input type="number" id="w0" value="1" min="0" style="width:50px"></label>
+      <label>2:<input type="number" id="w1" value="1" min="0" style="width:50px"></label>
+      <label>3:<input type="number" id="w2" value="1" min="0" style="width:50px"></label>
+    </div>
+    <div class="options">
+      <div class="option" data-index="0" style="background:#ff595e"><div class="label">1</div><div class="num">--</div></div>
+      <div class="option" data-index="1" style="background:#1982c4"><div class="label">2</div><div class="num">--</div></div>
+      <div class="option" data-index="2" style="background:#8ac926"><div class="label">3</div><div class="num">--</div></div>
+    </div>
+    <button id="drawBtn">抽奖</button>
+    <div id="result" class="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
